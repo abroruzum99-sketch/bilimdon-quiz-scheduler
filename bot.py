@@ -38,7 +38,7 @@ def api(method, payload):
 
 
 def normalize(text):
-    return re.sub(r"\\s+", " ", text.casefold()).strip()
+    return re.sub(r"\s+", " ", text.casefold()).strip()
 
 
 CATEGORY_STYLE = {
@@ -54,13 +54,15 @@ CATEGORY_STYLE = {
 
 def format_explanation(text):
     # Telegram quiz izohi 200 belgidan oshmasligi kerak.
-    body = re.sub(r"^\\s*💡\\s*", "", str(text or "")).strip()
-    prefix = "💡 BILIB OLING\\n"
+    body = re.sub(r"^\s*💡\s*", "", str(text or "")).strip()
+    prefix = "💡 BILIB OLING\n"
     limit = 200 - len(prefix)
     if len(body) > limit:
         shortened = body[:limit + 1]
         body = shortened.rsplit(" ", 1)[0].rstrip(" .,!?:;") if " " in shortened else shortened[:limit]
     return prefix + body
+
+
 def question_tokens(text):
     words = re.findall(r"[a-zA-ZА-Яа-яЁёЎўҚқҒғҲҳ0-9]+", normalize(text))
     stop = {"qaysi", "qanday", "necha", "nima", "haqida", "bo‘lgan", "bo'lgan"}
@@ -254,7 +256,7 @@ def main():
     for q in batch:
         api("sendPoll", {
             "chat_id": CHANNEL_ID,
-            "question": f'{CATEGORY_STYLE.get(q["category"], q["category"].upper())}\\n❓ {q["question"]}',
+            "question": f'{CATEGORY_STYLE.get(q["category"], q["category"].upper())}\n❓ {q["question"]}',
             "options": json.dumps(q["options"], ensure_ascii=False),
             "type": "quiz",
             "correct_option_id": str(q["answer"]),
