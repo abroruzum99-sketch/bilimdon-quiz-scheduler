@@ -234,7 +234,7 @@ def main():
     for q in batch:
         api("sendPoll", {
             "chat_id": CHANNEL_ID,
-            "question": f'{q["category"]} | {q.get("difficulty", "orta").capitalize()} | {q["question"]}',
+            "question": f'{q["category"]} | {q["question"]}',
             "options": json.dumps(q["options"], ensure_ascii=False),
             "type": "quiz",
             "correct_option_id": str(q["answer"]),
