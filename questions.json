@@ -1,0 +1,842 @@
+[
+  {
+    "id": "q001",
+    "category": "Tarix",
+    "question": "Buyuk Ipak yo‘li asosan qaysi hududlarni bog‘lagan?",
+    "options": [
+      "Sharqiy Osiyo va O‘rta yer dengizi",
+      "Janubiy Amerika va Afrika",
+      "Avstraliya va Yevropa",
+      "Shimoliy qutb va Hindiston"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q002",
+    "category": "Tarix",
+    "question": "Amir Temur davlatining poytaxti qaysi shahar bo‘lgan?",
+    "options": [
+      "Buxoro",
+      "Samarqand",
+      "Xiva",
+      "Toshkent"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q003",
+    "category": "Tarix",
+    "question": "Qadimgi Misr yozuvi qanday ataladi?",
+    "options": [
+      "Mixxat",
+      "Run yozuvi",
+      "Iyeroglif",
+      "Lotin yozuvi"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q004",
+    "category": "Tarix",
+    "question": "Rim imperiyasining mashhur amfiteatri qaysi?",
+    "options": [
+      "Parfenon",
+      "Kolizey",
+      "Akropol",
+      "Panteon"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q005",
+    "category": "Tarix",
+    "question": "Fransuz inqilobi qaysi yilda boshlangan?",
+    "options": [
+      "1776",
+      "1789",
+      "1812",
+      "1848"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q006",
+    "category": "Tarix",
+    "question": "Birinchi jahon urushi qaysi yilda boshlangan?",
+    "options": [
+      "1912",
+      "1914",
+      "1916",
+      "1918"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q007",
+    "category": "Tarix",
+    "question": "Qog‘oz ilk bor qaysi mamlakatda ixtiro qilingan?",
+    "options": [
+      "Xitoy",
+      "Misr",
+      "Yunoniston",
+      "Hindiston"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q008",
+    "category": "Tarix",
+    "question": "Registon maydoni qaysi shaharda joylashgan?",
+    "options": [
+      "Buxoro",
+      "Samarqand",
+      "Qo‘qon",
+      "Termiz"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q009",
+    "category": "Tarix",
+    "question": "Mo‘g‘ullar imperiyasining asoschisi kim?",
+    "options": [
+      "Amir Temur",
+      "Chingizxon",
+      "Xubilayxon",
+      "Botuxon"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q010",
+    "category": "Tarix",
+    "question": "AQSh Mustaqillik deklaratsiyasi qaysi yilda qabul qilingan?",
+    "options": [
+      "1492",
+      "1776",
+      "1789",
+      "1865"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q011",
+    "category": "Geografiya",
+    "question": "Dunyodagi eng katta okean qaysi?",
+    "options": [
+      "Atlantika",
+      "Hind",
+      "Tinch",
+      "Shimoliy Muz"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q012",
+    "category": "Geografiya",
+    "question": "Yer yuzidagi eng baland cho‘qqi qaysi?",
+    "options": [
+      "K2",
+      "Kilimanjaro",
+      "Everest",
+      "Elbrus"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q013",
+    "category": "Geografiya",
+    "question": "O‘zbekiston nechta davlat bilan chegaradosh?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q014",
+    "category": "Geografiya",
+    "question": "Amazonka daryosi asosan qaysi materikda oqadi?",
+    "options": [
+      "Afrika",
+      "Osiyo",
+      "Janubiy Amerika",
+      "Yevropa"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q015",
+    "category": "Geografiya",
+    "question": "Dunyodagi eng katta issiq cho‘l qaysi?",
+    "options": [
+      "Gobi",
+      "Sahroi Kabir",
+      "Kalahari",
+      "Atakama"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q016",
+    "category": "Geografiya",
+    "question": "Yaponiya poytaxti qaysi?",
+    "options": [
+      "Kioto",
+      "Osaka",
+      "Tokio",
+      "Nagoya"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q017",
+    "category": "Geografiya",
+    "question": "Qaysi davlat hududi butunlay Janubiy Afrikaning ichida joylashgan?",
+    "options": [
+      "Lesoto",
+      "Botsvana",
+      "Namibiya",
+      "Zambiya"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q018",
+    "category": "Geografiya",
+    "question": "Nil daryosi qaysi dengizga quyiladi?",
+    "options": [
+      "Qizil dengiz",
+      "Arabiston dengizi",
+      "O‘rta yer dengizi",
+      "Qora dengiz"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q019",
+    "category": "Geografiya",
+    "question": "Dunyodagi eng katta orol qaysi?",
+    "options": [
+      "Madagaskar",
+      "Grenlandiya",
+      "Borneo",
+      "Yangi Gvineya"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q020",
+    "category": "Geografiya",
+    "question": "Ekvator qaysi kenglikdan o‘tadi?",
+    "options": [
+      "0°",
+      "23,5° shimoliy",
+      "66,5° janubiy",
+      "90°"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q021",
+    "category": "Umumiy bilimlar",
+    "question": "Bir yilda kabisa bo‘lmasa, necha kun bor?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "360"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q022",
+    "category": "Umumiy bilimlar",
+    "question": "Suvning kimyoviy formulasi qaysi?",
+    "options": [
+      "CO₂",
+      "H₂O",
+      "O₂",
+      "NaCl"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q023",
+    "category": "Umumiy bilimlar",
+    "question": "Inson tanasidagi eng katta organ qaysi?",
+    "options": [
+      "Jigar",
+      "Teri",
+      "Yurak",
+      "O‘pka"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q024",
+    "category": "Umumiy bilimlar",
+    "question": "Kamalakda odatda nechta rang ajratiladi?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q025",
+    "category": "Umumiy bilimlar",
+    "question": "Asalni ishlab chiqaradigan hasharot qaysi?",
+    "options": [
+      "Chumoli",
+      "Asalari",
+      "Kapalak",
+      "Qo‘ng‘iz"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q026",
+    "category": "Umumiy bilimlar",
+    "question": "Bir kilometr necha metr?",
+    "options": [
+      "100",
+      "500",
+      "1000",
+      "10000"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q027",
+    "category": "Umumiy bilimlar",
+    "question": "Odamda odatda nechta doimiy tish bo‘ladi?",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q028",
+    "category": "Umumiy bilimlar",
+    "question": "Dunyodagi eng ko‘p ona tilida so‘zlashuvchilarga ega tillardan biri qaysi?",
+    "options": [
+      "Mandarin xitoy tili",
+      "Island tili",
+      "Lotin tili",
+      "Esperanto"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q029",
+    "category": "Umumiy bilimlar",
+    "question": "Kompasning magnit strelkasi odatda qaysi tomonni ko‘rsatadi?",
+    "options": [
+      "Sharq",
+      "G‘arb",
+      "Shimol",
+      "Janub"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q030",
+    "category": "Umumiy bilimlar",
+    "question": "Bir asr necha yil?",
+    "options": [
+      "10",
+      "50",
+      "100",
+      "1000"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q031",
+    "category": "Fan va texnika",
+    "question": "Elektr toki kuchi qaysi birlikda o‘lchanadi?",
+    "options": [
+      "Volt",
+      "Amper",
+      "Om",
+      "Vatt"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q032",
+    "category": "Fan va texnika",
+    "question": "Quyosh sistemasidagi eng katta sayyora qaysi?",
+    "options": [
+      "Saturn",
+      "Neptun",
+      "Yupiter",
+      "Yer"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q033",
+    "category": "Fan va texnika",
+    "question": "O‘simliklar fotosintez jarayonida qaysi gazni yutadi?",
+    "options": [
+      "Kislorod",
+      "Azot",
+      "Karbonat angidrid",
+      "Vodorod"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q034",
+    "category": "Fan va texnika",
+    "question": "Atom yadrosida qaysi zarralar bo‘ladi?",
+    "options": [
+      "Proton va neytron",
+      "Elektron va foton",
+      "Faqat elektron",
+      "Foton va neytron"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q035",
+    "category": "Fan va texnika",
+    "question": "Kompyuterning asosiy hisoblash qurilmasi nima?",
+    "options": [
+      "Monitor",
+      "Protsessor",
+      "Klaviatura",
+      "Sichqoncha"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q036",
+    "category": "Fan va texnika",
+    "question": "Yorug‘lik vakuumda taxminan qanday tezlikda tarqaladi?",
+    "options": [
+      "300 ming km/s",
+      "30 ming km/s",
+      "3 ming km/s",
+      "300 km/s"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q037",
+    "category": "Fan va texnika",
+    "question": "Suv normal atmosfera bosimida necha °C da qaynaydi?",
+    "options": [
+      "0",
+      "50",
+      "100",
+      "150"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q038",
+    "category": "Fan va texnika",
+    "question": "DNKning asosiy vazifasi nima?",
+    "options": [
+      "Energiya ishlab chiqarish",
+      "Irsiy axborotni saqlash",
+      "Qonni haydash",
+      "Ovqat hazm qilish"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q039",
+    "category": "Fan va texnika",
+    "question": "Magnitning bir xil qutblari qanday ta’sirlashadi?",
+    "options": [
+      "Tortishadi",
+      "Itarishadi",
+      "Ta’sirlashmaydi",
+      "Erib ketadi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q040",
+    "category": "Fan va texnika",
+    "question": "Quyosh energiyasini elektrga aylantiruvchi qurilma qaysi?",
+    "options": [
+      "Turbina",
+      "Fotovoltaik panel",
+      "Generator dizeli",
+      "Transformator"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q041",
+    "category": "Mantiqiy savollar",
+    "question": "2, 4, 8, 16, ... ketma-ketlikdagi keyingi son qaysi?",
+    "options": [
+      "20",
+      "24",
+      "32",
+      "36"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q042",
+    "category": "Mantiqiy savollar",
+    "question": "Bir haftada nechta soat bor?",
+    "options": [
+      "148",
+      "160",
+      "168",
+      "176"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q043",
+    "category": "Mantiqiy savollar",
+    "question": "5 ta mashina 5 daqiqada 5 ta buyum tayyorlasa, 1 mashina 1 buyumni necha daqiqada tayyorlaydi?",
+    "options": [
+      "1",
+      "5",
+      "10",
+      "25"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q044",
+    "category": "Mantiqiy savollar",
+    "question": "Soat 3:00 bo‘lganda strelkalar orasidagi burchak necha daraja?",
+    "options": [
+      "45°",
+      "60°",
+      "90°",
+      "180°"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q045",
+    "category": "Mantiqiy savollar",
+    "question": "Uchta olma bor. Ikkitasini oldingiz. Sizda nechta olma bor?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q046",
+    "category": "Mantiqiy savollar",
+    "question": "Ketma-ketlikni davom ettiring: 1, 1, 2, 3, 5, 8, ...",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q047",
+    "category": "Mantiqiy savollar",
+    "question": "Agar barcha atirgullar gul bo‘lsa, qaysi xulosa aniq to‘g‘ri?",
+    "options": [
+      "Barcha gullar atirgul",
+      "Atirgullar gullar turiga kiradi",
+      "Hech bir atirgul gul emas",
+      "Barcha o‘simliklar atirgul"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q048",
+    "category": "Mantiqiy savollar",
+    "question": "Bir kilogramm paxta va bir kilogramm temirning qaysi biri og‘irroq?",
+    "options": [
+      "Paxta",
+      "Temir",
+      "Ikkalasi teng",
+      "Hajmiga bog‘liq"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q049",
+    "category": "Mantiqiy savollar",
+    "question": "12 ning yarmi ustiga 6 qo‘shilsa, natija nechchi?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q050",
+    "category": "Mantiqiy savollar",
+    "question": "To‘rt burchakli xonaning har burchagida bittadan mushuk o‘tiribdi. Jami nechta mushuk bor?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q051",
+    "category": "Sport",
+    "question": "Futbol jamoasida maydonda nechta o‘yinchi bo‘ladi?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q052",
+    "category": "Sport",
+    "question": "Olimpiya halqalari nechta?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q053",
+    "category": "Sport",
+    "question": "Tennisda 40:40 hisobidan keyingi tenglik holati nima deyiladi?",
+    "options": [
+      "Set",
+      "Deuce",
+      "Break",
+      "Tie"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q054",
+    "category": "Sport",
+    "question": "Marafon masofasi taxminan necha kilometr?",
+    "options": [
+      "21,1",
+      "42,195",
+      "50",
+      "100"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q055",
+    "category": "Sport",
+    "question": "Basketbolda maydonda bir jamoada nechta o‘yinchi bo‘ladi?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "11"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q056",
+    "category": "Sport",
+    "question": "Shaxmatda har bir o‘yinchi o‘yinni nechta dona bilan boshlaydi?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q057",
+    "category": "Sport",
+    "question": "Futbol bo‘yicha Jahon chempionati odatda necha yilda bir o‘tkaziladi?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q058",
+    "category": "Sport",
+    "question": "Suzishning brass usulida sportchi qanday harakatlanadi?",
+    "options": [
+      "Faqat bir qo‘l bilan",
+      "Qo‘l va oyoqlarni simmetrik harakatlantirib",
+      "Faqat oyoq bilan",
+      "Orqasi bilan doim"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q059",
+    "category": "Sport",
+    "question": "Voleybol jamoasida maydonda nechta o‘yinchi bo‘ladi?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q060",
+    "category": "Sport",
+    "question": "Velosportdagi Tour de France qaysi sport turiga tegishli?",
+    "options": [
+      "Mototsikl",
+      "Velosport",
+      "Yugurish",
+      "Chang‘i"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q061",
+    "category": "Adabiyot",
+    "question": "“Xamsa” asarining muallifi kim?",
+    "options": [
+      "Zahiriddin Bobur",
+      "Alisher Navoiy",
+      "Ogahiy",
+      "Muqimiy"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q062",
+    "category": "Adabiyot",
+    "question": "“O‘tkan kunlar” romanini kim yozgan?",
+    "options": [
+      "Cho‘lpon",
+      "Abdulla Qodiriy",
+      "Oybek",
+      "G‘afur G‘ulom"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q063",
+    "category": "Adabiyot",
+    "question": "“Kichkina shahzoda” asari muallifi kim?",
+    "options": [
+      "Jyul Vern",
+      "Antuan de Sent-Ekzyuperi",
+      "Mark Tven",
+      "Jek London"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q064",
+    "category": "Adabiyot",
+    "question": "“Boburnoma” asari kimga tegishli?",
+    "options": [
+      "Amir Temur",
+      "Zahiriddin Muhammad Bobur",
+      "Alisher Navoiy",
+      "Mirzo Ulug‘bek"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q065",
+    "category": "Adabiyot",
+    "question": "“Hamlet” tragediyasini kim yozgan?",
+    "options": [
+      "Charlz Dikkens",
+      "Uilyam Shekspir",
+      "Viktor Gyugo",
+      "Gyote"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q066",
+    "category": "Adabiyot",
+    "question": "“Sariq devni minib” asarining muallifi kim?",
+    "options": [
+      "Xudoyberdi To‘xtaboyev",
+      "Tog‘ay Murod",
+      "Pirimqul Qodirov",
+      "O‘tkir Hoshimov"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q067",
+    "category": "Adabiyot",
+    "question": "“Alpomish” qanday adabiy janrga mansub?",
+    "options": [
+      "Doston",
+      "Roman",
+      "Masal",
+      "Hikoya"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q068",
+    "category": "Adabiyot",
+    "question": "“Kecha va kunduz” romanini kim yozgan?",
+    "options": [
+      "Cho‘lpon",
+      "Oybek",
+      "Abdulla Qahhor",
+      "Hamza"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q069",
+    "category": "Adabiyot",
+    "question": "“Don Kixot” romanining muallifi kim?",
+    "options": [
+      "Migel de Servantes",
+      "Dante Aligyeri",
+      "Lev Tolstoy",
+      "Frans Kafka"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q070",
+    "category": "Adabiyot",
+    "question": "“Qutadg‘u bilig” asari muallifi kim?",
+    "options": [
+      "Mahmud Koshg‘ariy",
+      "Yusuf Xos Hojib",
+      "Ahmad Yassaviy",
+      "Beruniy"
+    ],
+    "answer": 1
+  }
+]
