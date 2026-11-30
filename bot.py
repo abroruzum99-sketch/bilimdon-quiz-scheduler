@@ -54,9 +54,14 @@ O‘zbek tilida aynan {count} ta yangi, fakt jihatdan aniq va qiziqarli viktorin
 Mavzularni teng aralashtir: Tarix, Geografiya, Umumiy bilimlar, Fan va texnika,
 Mantiqiy savollar, Sport, Adabiyot. Qiyinlik darajalari oson, o‘rta va qiyin bo‘lsin.
 Har savolda 4 ta qisqa, bir-biridan farqli javob varianti bo‘lsin.
+Savol matnini qiziqarli, tabiiy va mazmunli tuz: kerak bo‘lsa, 1 jumlalik tarixiy,
+ilmiy yoki hayotiy kontekst bilan boshlagin, keyin aniq savol ber. Ortiqcha kirish
+va sun’iy dramatizatsiyadan qoch. Telegram uchun savol matni 300 belgidan oshmasin.
 Faqat bitta javob to‘g‘ri bo‘lsin. Har savol uchun o‘zbek tilida 1-2 jumlalik
-aniq va foydali explanation yoz; unda javobning sababi tushuntirilsin. Noaniq, bahsli, eskirishi mumkin bo‘lgan
-va javobi kontekstga bog‘liq savollarni ishlatma. O‘zbek imlosiga rioya qil.
+aniq va foydali explanation yoz; unda faqat javobni takrorlama, nima sababdan
+to‘g‘ri ekanini va imkon bo‘lsa bitta esda qolarli faktni tushuntir.
+Noaniq, bahsli, eskirishi mumkin bo‘lgan va javobi kontekstga bog‘liq savollarni
+ishlatma. O‘zbek imlosiga rioya qil.
 Quyidagi savollarga mazmunan ham o‘xshash yoki takror savollar tuzma:
 {json.dumps(sorted(known), ensure_ascii=False)}
 
