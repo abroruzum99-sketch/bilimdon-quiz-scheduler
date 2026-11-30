@@ -65,7 +65,8 @@ Faqat quyidagi JSON massivini qaytar, izoh va markdown qo‘shma:
     "category": "Tarix",
     "question": "Savol matni?",
     "options": ["A", "B", "C", "D"],
-    "answer": 0
+    "answer": 0,
+    "explanation": "To‘g‘ri javobning qisqa izohi."
   }}
 ]
 answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
@@ -115,6 +116,7 @@ answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
         question = item.get("question")
         options = item.get("options")
         answer = item.get("answer")
+        explanation = item.get("explanation", "")
         if category not in CATEGORIES or not isinstance(question, str) or len(question.strip()) < 12:
             continue
         if not isinstance(options, list) or len(options) != 4 or not all(isinstance(x, str) and x.strip() for x in options):
@@ -122,6 +124,8 @@ answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
         if len({normalize(x) for x in options}) != 4:
             continue
         if not isinstance(answer, int) or isinstance(answer, bool) or answer not in range(4):
+            continue
+        if not isinstance(explanation, str) or not explanation.strip():
             continue
         key = normalize(question)
         if key in known:
@@ -132,7 +136,8 @@ answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
             "category": category,
             "question": question.strip(),
             "options": [x.strip() for x in options],
-            "answer": answer
+            "answer": answer,
+            "explanation": explanation.strip()[:200]
         })
         known.add(key)
 
@@ -158,6 +163,22 @@ def main():
         available.extend(fresh)
         print(f"AI avtomatik ravishda {len(fresh)} ta yangi savol yaratdi.")
 
+    # Kanal reaksiyalarini yoqish (botda kanal sozlamalarini o‘zgartirish huquqi bo‘lishi kerak).
+    try:
+        api("setChatAvailableReactions", {
+            "chat_id": CHANNEL_ID,
+            "available_reactions": json.dumps([
+                {"type": "emoji", "emoji": "👍"},
+                {"type": "emoji", "emoji": "❤️"},
+                {"type": "emoji", "emoji": "🔥"},
+                {"type": "emoji", "emoji": "🤔"},
+                {"type": "emoji", "emoji": "👏"}
+            ], ensure_ascii=False)
+        })
+        print("Kanal reaksiyalari yangilandi.")
+    except RuntimeError as exc:
+        print(f"Reaksiyalarni avtomatik sozlab bo‘lmadi (admin huquqlarini tekshiring): {exc}")
+
     now = datetime.now(timezone.utc)
     slot = "lunch" if now.hour < 12 else "evening"
     rng = __import__("random").Random(now.strftime("%Y-%m-%d") + slot)
@@ -172,7 +193,8 @@ def main():
             "type": "quiz",
             "correct_option_id": str(q["answer"]),
             "is_anonymous": "true",
-            "allows_multiple_answers": "false"
+            "allows_multiple_answers": "false",
+            "explanation": q.get("explanation") or f'💡 To‘g‘ri javob: {q["options"][q["answer"]]}'
         })
         used.add(q["id"])
         STATE.write_text(
