@@ -54,7 +54,8 @@ O‘zbek tilida aynan {count} ta yangi, fakt jihatdan aniq va qiziqarli viktorin
 Mavzularni teng aralashtir: Tarix, Geografiya, Umumiy bilimlar, Fan va texnika,
 Mantiqiy savollar, Sport, Adabiyot. Qiyinlik darajalari oson, o‘rta va qiyin bo‘lsin.
 Har savolda 4 ta qisqa, bir-biridan farqli javob varianti bo‘lsin.
-Faqat bitta javob to‘g‘ri bo‘lsin. Noaniq, bahsli, eskirishi mumkin bo‘lgan
+Faqat bitta javob to‘g‘ri bo‘lsin. Har savol uchun o‘zbek tilida 1-2 jumlalik
+aniq va foydali explanation yoz; unda javobning sababi tushuntirilsin. Noaniq, bahsli, eskirishi mumkin bo‘lgan
 va javobi kontekstga bog‘liq savollarni ishlatma. O‘zbek imlosiga rioya qil.
 Quyidagi savollarga mazmunan ham o‘xshash yoki takror savollar tuzma:
 {json.dumps(sorted(known), ensure_ascii=False)}
