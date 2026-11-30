@@ -1,6 +1,7 @@
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -11,15 +12,22 @@ CHANNEL_ID = os.getenv("CHANNEL_ID", "@Bilimdon_Quiz_UZ")
 BANK = Path("questions.json")
 STATE = Path("used_questions.json")
 
+
 def api(method, payload):
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/{method}"
     data = urllib.parse.urlencode(payload).encode()
     req = urllib.request.Request(url, data=data)
-    with urllib.request.urlopen(req, timeout=30) as response:
-        result = json.loads(response.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=30) as response:
+            result = json.loads(response.read().decode())
+    except urllib.error.HTTPError as exc:
+        # Telegram's response body explains the cause; never print the tokenized URL.
+        detail = exc.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"Telegram API {method} returned HTTP {exc.code}: {detail}") from None
     if not result.get("ok"):
-        raise RuntimeError(result)
+        raise RuntimeError(f"Telegram API {method} failed: {result}")
     return result["result"]
+
 
 def main():
     bank = json.loads(BANK.read_text(encoding="utf-8"))
@@ -47,6 +55,7 @@ def main():
         used.add(q["id"])
         STATE.write_text(json.dumps({"used": sorted(used)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f'Sent {q["id"]}: {q["question"]}')
+
 
 if __name__ == "__main__":
     main()
