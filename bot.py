@@ -41,6 +41,26 @@ def normalize(text):
     return re.sub(r"\s+", " ", text.casefold()).strip()
 
 
+def question_tokens(text):
+    words = re.findall(r"[a-zA-ZА-Яа-яЁёЎўҚқҒғҲҳ0-9]+", normalize(text))
+    stop = {"qaysi", "qanday", "necha", "nima", "haqida", "bo‘lgan", "bo'lgan"}
+    return {word for word in words if len(word) > 2 and word not in stop}
+
+
+def is_near_duplicate(question, known_questions):
+    tokens = question_tokens(question)
+    if len(tokens) < 4:
+        return False
+    for previous in known_questions:
+        other = question_tokens(previous)
+        if len(other) < 4:
+            continue
+        similarity = len(tokens & other) / len(tokens | other)
+        if similarity >= 0.82:
+            return True
+    return False
+
+
 def generate_questions(existing, count):
     if not GEMINI_API_KEY:
         raise RuntimeError(
@@ -49,10 +69,11 @@ def generate_questions(existing, count):
         )
 
     known = {normalize(q["question"]) for q in existing}
+    known_questions = [q["question"] for q in existing]
     prompt = f"""
 O‘zbek tilida aynan {count} ta yangi, fakt jihatdan aniq va qiziqarli viktorina savoli tuz.
 Mavzularni teng aralashtir: Tarix, Geografiya, Umumiy bilimlar, Fan va texnika,
-Mantiqiy savollar, Sport, Adabiyot. Qiyinlik darajalari oson, o‘rta va qiyin bo‘lsin.
+Mantiqiy savollar, Sport, Adabiyot. Qiyinlik darajalari oson, o‘rta va qiyin bo‘lsin; har bir savolga difficulty maydonida aynan shu uch qiymatdan birini yoz.
 Har savolda 4 ta qisqa, bir-biridan farqli javob varianti bo‘lsin.
 Savol matnini qiziqarli, tabiiy va mazmunli tuz: kerak bo‘lsa, 1 jumlalik tarixiy,
 ilmiy yoki hayotiy kontekst bilan boshlagin, keyin aniq savol ber. Ortiqcha kirish
@@ -72,7 +93,8 @@ Faqat quyidagi JSON massivini qaytar, izoh va markdown qo‘shma:
     "question": "Savol matni?",
     "options": ["A", "B", "C", "D"],
     "answer": 0,
-    "explanation": "To‘g‘ri javobning qisqa izohi."
+    "explanation": "To‘g‘ri javobning qisqa izohi.",
+    "difficulty": "oson"
   }}
 ]
 answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
@@ -123,6 +145,7 @@ answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
         options = item.get("options")
         answer = item.get("answer")
         explanation = item.get("explanation", "")
+        difficulty = item.get("difficulty", "")
         if category not in CATEGORIES or not isinstance(question, str) or len(question.strip()) < 12:
             continue
         if not isinstance(options, list) or len(options) != 4 or not all(isinstance(x, str) and x.strip() for x in options):
@@ -133,8 +156,10 @@ answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
             continue
         if not isinstance(explanation, str) or not explanation.strip():
             continue
+        if difficulty not in ("oson", "orta", "qiyin"):
+            continue
         key = normalize(question)
-        if key in known:
+        if key in known or is_near_duplicate(question, known_questions):
             continue
         qid = "ai-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]
         added.append({
@@ -143,9 +168,11 @@ answer 0 dan 3 gacha bo‘lgan to‘g‘ri variant indeksi.
             "question": question.strip(),
             "options": [x.strip() for x in options],
             "answer": answer,
-            "explanation": explanation.strip()[:200]
+            "explanation": explanation.strip()[:200],
+            "difficulty": difficulty
         })
         known.add(key)
+        known_questions.append(question)
 
     if len(added) < count:
         raise RuntimeError(
@@ -188,13 +215,26 @@ def main():
     now = datetime.now(timezone.utc)
     slot = "lunch" if now.hour < 12 else "evening"
     rng = __import__("random").Random(now.strftime("%Y-%m-%d") + slot)
-    rng.shuffle(available)
-    batch = available[:10]
+    # Har postda turli darajalar aralash bo‘lishi uchun 3/4/3 nisbatda tanlaymiz.
+    levels = {"oson": [], "orta": [], "qiyin": []}
+    for question in available:
+        level = question.get("difficulty", "orta")
+        levels[level if level in levels else "orta"].append(question)
+    batch = []
+    for level, amount in (("oson", 3), ("orta", 4), ("qiyin", 3)):
+        rng.shuffle(levels[level])
+        batch.extend(levels[level][:amount])
+    if len(batch) < 10:
+        selected = {q["id"] for q in batch}
+        remainder = [q for q in available if q["id"] not in selected]
+        rng.shuffle(remainder)
+        batch.extend(remainder[:10 - len(batch)])
+    rng.shuffle(batch)
 
     for q in batch:
         api("sendPoll", {
             "chat_id": CHANNEL_ID,
-            "question": f'{q["category"]} | {q["question"]}',
+            "question": f'{q["category"]} | {q.get("difficulty", "orta").capitalize()} | {q["question"]}',
             "options": json.dumps(q["options"], ensure_ascii=False),
             "type": "quiz",
             "correct_option_id": str(q["answer"]),
