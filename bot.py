@@ -19,7 +19,7 @@ CATEGORIES = [
     "Tarix", "Geografiya", "Umumiy bilimlar", "Fan va texnika",
     "Mantiqiy savollar", "Sport", "Adabiyot"
 ]
-TARGET_AVAILABLE = 30
+TARGET_AVAILABLE = 45
 
 
 def api(method, payload):
@@ -243,17 +243,17 @@ def main():
         level = question.get("difficulty", "orta")
         levels[level if level in levels else "orta"].append(question)
     batch = []
-    for level, amount in (("oson", 3), ("orta", 4), ("qiyin", 3)):
+    for level, amount in (("oson", 4), ("orta", 7), ("qiyin", 4)):
         rng.shuffle(levels[level])
         batch.extend(levels[level][:amount])
-    if len(batch) < 10:
+    if len(batch) < 15:
         selected = {q["id"] for q in batch}
         remainder = [q for q in available if q["id"] not in selected]
         rng.shuffle(remainder)
-        batch.extend(remainder[:10 - len(batch)])
+        batch.extend(remainder[:15 - len(batch)])
     rng.shuffle(batch)
 
-    for q in batch:
+    for q in batch[:15]:
         api("sendPoll", {
             "chat_id": CHANNEL_ID,
             "question": f'{CATEGORY_STYLE.get(q["category"], q["category"].upper())}\n❓ {q["question"]}',
