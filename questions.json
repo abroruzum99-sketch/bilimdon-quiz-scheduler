@@ -838,5 +838,845 @@
       "Beruniy"
     ],
     "answer": 1
+  },
+  {
+    "id": "q071",
+    "category": "Tarix",
+    "question": "Qadimgi Olimpiya o‘yinlari qaysi hududda boshlangan?",
+    "options": [
+      "Qadimgi Yunoniston",
+      "Qadimgi Rim",
+      "Misr",
+      "Fors"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q072",
+    "category": "Tarix",
+    "question": "Magna Carta hujjati qaysi yilda imzolangan?",
+    "options": [
+      "1066",
+      "1215",
+      "1492",
+      "1648"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q073",
+    "category": "Tarix",
+    "question": "Berlin devori qaysi yilda qulagan?",
+    "options": [
+      "1961",
+      "1975",
+      "1989",
+      "1991"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q074",
+    "category": "Tarix",
+    "question": "Machu-Pikchu qaysi sivilizatsiya bilan bog‘liq?",
+    "options": [
+      "Mayya",
+      "Inka",
+      "Aztek",
+      "Olmek"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q075",
+    "category": "Tarix",
+    "question": "Qadimgi Afina qaysi davlat hududida joylashgan edi?",
+    "options": [
+      "Italiya",
+      "Gretsiya",
+      "Turkiya",
+      "Misr"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q076",
+    "category": "Tarix",
+    "question": "Mirzo Ulug‘bek tarixda ko‘proq qaysi soha bilan mashhur?",
+    "options": [
+      "Astronomiya",
+      "Kimyo",
+      "Tibbiyot",
+      "Dengizchilik"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q077",
+    "category": "Tarix",
+    "question": "Ikkinchi jahon urushi qaysi yilda tugagan?",
+    "options": [
+      "1943",
+      "1944",
+      "1945",
+      "1947"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q078",
+    "category": "Tarix",
+    "question": "Buyuk Xitoy devori asosan qaysi maqsadda qurilgan?",
+    "options": [
+      "Savdo porti sifatida",
+      "Mudofaa uchun",
+      "Suv ombori sifatida",
+      "Ibodatxona sifatida"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q079",
+    "category": "Tarix",
+    "question": "Qadimgi Mesopotamiya qaysi ikki daryo oralig‘ida joylashgan?",
+    "options": [
+      "Nil va Kongo",
+      "Dajla va Furot",
+      "Hind va Gang",
+      "Amudaryo va Sirdaryo"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q080",
+    "category": "Tarix",
+    "question": "Buxorodagi Ismoil Somoniy maqbarasi qaysi asrga oid?",
+    "options": [
+      "IX–X asrlar",
+      "XIII–XIV asrlar",
+      "XV–XVI asrlar",
+      "XVIII–XIX asrlar"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q081",
+    "category": "Geografiya",
+    "question": "Afrikadagi eng baland tog‘ qaysi?",
+    "options": [
+      "Kilimanjaro",
+      "Atlas",
+      "Drakensberg",
+      "Kenya tog‘i"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q082",
+    "category": "Geografiya",
+    "question": "Kanadaning poytaxti qaysi shahar?",
+    "options": [
+      "Toronto",
+      "Vankuver",
+      "Ottava",
+      "Monreal"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q083",
+    "category": "Geografiya",
+    "question": "Qaysi dengiz dunyodagi eng sho‘r suv havzalaridan biri?",
+    "options": [
+      "Boltiq dengizi",
+      "O‘lik dengiz",
+      "Qora dengiz",
+      "Shimoliy dengiz"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q084",
+    "category": "Geografiya",
+    "question": "And tog‘lari qaysi materikda joylashgan?",
+    "options": [
+      "Shimoliy Amerika",
+      "Janubiy Amerika",
+      "Afrika",
+      "Osiyo"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q085",
+    "category": "Geografiya",
+    "question": "Turkiyaning eng katta shahri qaysi?",
+    "options": [
+      "Anqara",
+      "Izmir",
+      "Istanbul",
+      "Antaliya"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q086",
+    "category": "Geografiya",
+    "question": "Qaysi davlat ikki qit’ada joylashgan?",
+    "options": [
+      "Portugaliya",
+      "Turkiya",
+      "Yaponiya",
+      "Meksika"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q087",
+    "category": "Geografiya",
+    "question": "Suvaysh kanali qaysi ikki suv havzasini bog‘laydi?",
+    "options": [
+      "Qora va Kaspiy dengizlari",
+      "O‘rta yer va Qizil dengizlar",
+      "Boltiq va Shimoliy dengizlar",
+      "Arabiston va Hind okeani"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q088",
+    "category": "Geografiya",
+    "question": "Dunyodagi eng chuqur ko‘l qaysi?",
+    "options": [
+      "Tanganika",
+      "Baykal",
+      "Viktoriya",
+      "Superior"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q089",
+    "category": "Geografiya",
+    "question": "O‘zbekistonning eng uzun daryolaridan biri qaysi?",
+    "options": [
+      "Sirdaryo",
+      "Zarafshon",
+      "Chirchiq",
+      "Qashqadaryo"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q090",
+    "category": "Geografiya",
+    "question": "Islandiya qaysi okean hududida joylashgan?",
+    "options": [
+      "Atlantika okeani",
+      "Hind okeani",
+      "Tinch okeani",
+      "Shimoliy Muz okeani"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q091",
+    "category": "Umumiy bilimlar",
+    "question": "Inson yuragi nechta kameradan iborat?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q092",
+    "category": "Umumiy bilimlar",
+    "question": "Qaysi metall xona haroratida suyuq holatda bo‘ladi?",
+    "options": [
+      "Temir",
+      "Simob",
+      "Mis",
+      "Alyuminiy"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q093",
+    "category": "Umumiy bilimlar",
+    "question": "Bir sutka necha soat?",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "36"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q094",
+    "category": "Umumiy bilimlar",
+    "question": "Dunyodagi eng tez yuguruvchi quruqlik hayvoni qaysi?",
+    "options": [
+      "Arslon",
+      "Gepard",
+      "Ot",
+      "Jayron"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q095",
+    "category": "Umumiy bilimlar",
+    "question": "Odam nafas olganda asosiy ravishda qaysi gazni qabul qiladi?",
+    "options": [
+      "Kislorod",
+      "Geliy",
+      "Metan",
+      "Vodorod"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q096",
+    "category": "Umumiy bilimlar",
+    "question": "Qaysi qush orqaga ucha olishi bilan mashhur?",
+    "options": [
+      "Burgut",
+      "Kolibri",
+      "Tuyaqush",
+      "Pingvin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q097",
+    "category": "Umumiy bilimlar",
+    "question": "Rim raqamida X nechani bildiradi?",
+    "options": [
+      "5",
+      "10",
+      "50",
+      "100"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q098",
+    "category": "Umumiy bilimlar",
+    "question": "Dunyodagi eng katta sutemizuvchi hayvon qaysi?",
+    "options": [
+      "Afrika fili",
+      "Ko‘k kit",
+      "Jirafa",
+      "Begemot"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q099",
+    "category": "Umumiy bilimlar",
+    "question": "Odam skeletida katta yoshda odatda nechta suyak bo‘ladi?",
+    "options": [
+      "106",
+      "206",
+      "306",
+      "406"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q100",
+    "category": "Umumiy bilimlar",
+    "question": "Qaysi fasldan keyin kuz keladi?",
+    "options": [
+      "Bahor",
+      "Yoz",
+      "Qish",
+      "Kuzdan keyin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q101",
+    "category": "Fan va texnika",
+    "question": "pH qiymati 7 dan kichik eritma qanday muhitga ega?",
+    "options": [
+      "Ishqoriy",
+      "Neytral",
+      "Kislotali",
+      "Metall"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q102",
+    "category": "Fan va texnika",
+    "question": "Yerning tabiiy yo‘ldoshi nima?",
+    "options": [
+      "Mars",
+      "Oy",
+      "Quyosh",
+      "Venera"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q103",
+    "category": "Fan va texnika",
+    "question": "Ovoz vakuumda tarqaladimi?",
+    "options": [
+      "Ha, juda tez",
+      "Yo‘q",
+      "Faqat yuqori tovushlar",
+      "Faqat past tovushlar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q104",
+    "category": "Fan va texnika",
+    "question": "Kuchning SI tizimidagi birligi qaysi?",
+    "options": [
+      "Joul",
+      "Nyuton",
+      "Paskal",
+      "Vatt"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q105",
+    "category": "Fan va texnika",
+    "question": "Qaysi sayyora Quyoshga eng yaqin?",
+    "options": [
+      "Venera",
+      "Merkuriy",
+      "Mars",
+      "Yer"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q106",
+    "category": "Fan va texnika",
+    "question": "Elektr qarshiligining o‘lchov birligi qaysi?",
+    "options": [
+      "Amper",
+      "Om",
+      "Volt",
+      "Kulon"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q107",
+    "category": "Fan va texnika",
+    "question": "Inson ko‘zi rangni qaysi yorug‘lik xususiyati orqali ajratadi?",
+    "options": [
+      "To‘lqin uzunligi",
+      "Havo bosimi",
+      "Magnit maydon",
+      "Tovush chastotasi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q108",
+    "category": "Fan va texnika",
+    "question": "Termometr nimani o‘lchaydi?",
+    "options": [
+      "Bosim",
+      "Harorat",
+      "Namlik",
+      "Tezlik"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q109",
+    "category": "Fan va texnika",
+    "question": "Qaysi qonun jismlarning o‘zaro tortishishini tavsiflaydi?",
+    "options": [
+      "Arximed qonuni",
+      "Butun olam tortishish qonuni",
+      "Om qonuni",
+      "Paskal qonuni"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q110",
+    "category": "Fan va texnika",
+    "question": "Fotosintez asosan o‘simlik hujayrasining qaysi qismida kechadi?",
+    "options": [
+      "Mitoxondriya",
+      "Xloroplast",
+      "Yadro",
+      "Ribosoma"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q111",
+    "category": "Mantiqiy savollar",
+    "question": "Ketma-ketlikni davom ettiring: 3, 6, 9, 12, ...",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "18"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q112",
+    "category": "Mantiqiy savollar",
+    "question": "Agar bugun seshanba bo‘lsa, 10 kundan keyin qaysi kun bo‘ladi?",
+    "options": [
+      "Payshanba",
+      "Juma",
+      "Shanba",
+      "Yakshanba"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q113",
+    "category": "Mantiqiy savollar",
+    "question": "4 ta daftar 20 000 so‘m bo‘lsa, 1 ta daftar qancha?",
+    "options": [
+      "2 000",
+      "4 000",
+      "5 000",
+      "8 000"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q114",
+    "category": "Mantiqiy savollar",
+    "question": "Qaysi son boshqalaridan farq qiladi: 2, 4, 8, 10, 16?",
+    "options": [
+      "2",
+      "4",
+      "10",
+      "16"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q115",
+    "category": "Mantiqiy savollar",
+    "question": "Bir oilada 2 ota va 2 o‘g‘il bor, lekin jami 3 kishi. Bu qanday mumkin?",
+    "options": [
+      "Ikki egizak bor",
+      "Bobo, ota va o‘g‘il",
+      "Bir kishi sanalmaydi",
+      "Bu mumkin emas"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q116",
+    "category": "Mantiqiy savollar",
+    "question": "Soat 6:00 da soat strelkalari orasidagi burchak qancha?",
+    "options": [
+      "90°",
+      "120°",
+      "180°",
+      "270°"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q117",
+    "category": "Mantiqiy savollar",
+    "question": "Agar 1=3, 2=6, 3=9 bo‘lsa, 4 nechaga teng?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q118",
+    "category": "Mantiqiy savollar",
+    "question": "Ketma-ketlik: 100, 90, 80, 70, ... Keyingi son?",
+    "options": [
+      "65",
+      "60",
+      "55",
+      "50"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q119",
+    "category": "Mantiqiy savollar",
+    "question": "Bir daraxtda 10 qush bor edi. Ovchi bittasini cho‘chitdi. Daraxtda nechta qush qoladi?",
+    "options": [
+      "9",
+      "10",
+      "1",
+      "0"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "q120",
+    "category": "Mantiqiy savollar",
+    "question": "Uchta ketma-ket butun son yig‘indisi 18. O‘rtadagi son nechchi?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q121",
+    "category": "Sport",
+    "question": "Stol tennisida o‘yin odatda nechta ochkogacha davom etadi?",
+    "options": [
+      "7",
+      "11",
+      "15",
+      "21"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q122",
+    "category": "Sport",
+    "question": "Boks ringining odatiy shakli qanday?",
+    "options": [
+      "Doira",
+      "Kvadrat",
+      "Uchburchak",
+      "Olti burchak"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q123",
+    "category": "Sport",
+    "question": "Futbolda darvozabon qo‘l bilan to‘pni qayerda ushlashi mumkin?",
+    "options": [
+      "Maydonning istalgan joyida",
+      "O‘z jarima maydonida",
+      "Raqib jarima maydonida",
+      "Faqat markazda"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q124",
+    "category": "Sport",
+    "question": "Gandbol jamoasida maydonda nechta o‘yinchi bo‘ladi?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q125",
+    "category": "Sport",
+    "question": "Qaysi sport turida “birdie” atamasi ishlatiladi?",
+    "options": [
+      "Golf",
+      "Regbi",
+      "Kurash",
+      "Boks"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q126",
+    "category": "Sport",
+    "question": "Formula-1 musobaqasida sportchilar nimani boshqaradi?",
+    "options": [
+      "Mototsikl",
+      "Poyga avtomobili",
+      "Qayiq",
+      "Velosiped"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q127",
+    "category": "Sport",
+    "question": "Qishki Olimpiya o‘yinlarida qaysi sport turi bor?",
+    "options": [
+      "Biatlon",
+      "Kriket",
+      "Beysbol",
+      "Suv polosi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q128",
+    "category": "Sport",
+    "question": "Regbi to‘pining shakli qanday?",
+    "options": [
+      "Shar",
+      "Oval",
+      "Kub",
+      "Silindr"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q129",
+    "category": "Sport",
+    "question": "Dzyudoda sportchi raqibini qanday mag‘lub etishga intiladi?",
+    "options": [
+      "Faqat yugurib",
+      "Uloqtirish yoki ushlab turish orqali",
+      "To‘p kiritib",
+      "Nishonga otib"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q130",
+    "category": "Sport",
+    "question": "Beysbol jamoasi maydonda odatda nechta himoyachi bilan o‘ynaydi?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "q131",
+    "category": "Adabiyot",
+    "question": "“Mehrobdan chayon” romanining muallifi kim?",
+    "options": [
+      "Abdulla Qodiriy",
+      "Oybek",
+      "Cho‘lpon",
+      "Said Ahmad"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q132",
+    "category": "Adabiyot",
+    "question": "“Shum bola” qissasini kim yozgan?",
+    "options": [
+      "G‘afur G‘ulom",
+      "Abdulla Qahhor",
+      "Hamid Olimjon",
+      "Erkin Vohidov"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q133",
+    "category": "Adabiyot",
+    "question": "“Iliada” dostonining an’anaviy muallifi kim?",
+    "options": [
+      "Vergiliy",
+      "Gomer",
+      "Sofokl",
+      "Aristofan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q134",
+    "category": "Adabiyot",
+    "question": "“Urush va tinchlik” romanini kim yozgan?",
+    "options": [
+      "Fyodor Dostoyevskiy",
+      "Lev Tolstoy",
+      "Anton Chexov",
+      "Ivan Turgenev"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q135",
+    "category": "Adabiyot",
+    "question": "“O‘tkan kunlar” asaridagi Otabek qaysi shaharlik savdogar?",
+    "options": [
+      "Toshkent",
+      "Buxoro",
+      "Xiva",
+      "Andijon"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q136",
+    "category": "Adabiyot",
+    "question": "“Devonu lug‘otit turk” asarining muallifi kim?",
+    "options": [
+      "Yusuf Xos Hojib",
+      "Mahmud Koshg‘ariy",
+      "Ahmad Yugnakiy",
+      "Alisher Navoiy"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q137",
+    "category": "Adabiyot",
+    "question": "“Faust” asarini yozgan nemis adibi kim?",
+    "options": [
+      "Gyote",
+      "Shiller",
+      "Kafka",
+      "Brext"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q138",
+    "category": "Adabiyot",
+    "question": "“Chol va dengiz” qissasi muallifi kim?",
+    "options": [
+      "Jek London",
+      "Ernest Heminguey",
+      "Mark Tven",
+      "Jorj Oruell"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "q139",
+    "category": "Adabiyot",
+    "question": "“Navoiy” tarixiy romanini kim yozgan?",
+    "options": [
+      "Oybek",
+      "Abdulla Qahhor",
+      "Pirimqul Qodirov",
+      "Odil Yoqubov"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "q140",
+    "category": "Adabiyot",
+    "question": "“Gulliverning sayohatlari” asarining muallifi kim?",
+    "options": [
+      "Jonatan Svift",
+      "Daniel Defo",
+      "Charlz Dikkens",
+      "Lyuis Kerroll"
+    ],
+    "answer": 0
   }
 ]
