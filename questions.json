@@ -2,7 +2,7 @@
   {
     "id": "q001",
     "category": "Tarix",
-    "question": "Buyuk Ipak yo‘li asosan qaysi hududlarni bog‘lagan?",
+    "question": "Qadimda ipak, ziravor va boshqa qimmatbaho mahsulotlar karvonlar orqali uzoq masofalarga tashilgan. Buyuk Ipak yo‘li asosan qaysi hududlarni bog‘lagan?",
     "options": [
       "Sharqiy Osiyo va O‘rta yer dengizi",
       "Janubiy Amerika va Afrika",
@@ -10,12 +10,12 @@
       "Shimoliy qutb va Hindiston"
     ],
     "answer": 0,
-    "explanation": "💡 To‘g‘ri javob: Sharqiy Osiyo va O‘rta yer dengizi."
+    "explanation": "💡 Bu savdo yo‘llari Sharqiy Osiyodan Markaziy Osiyo orqali Yaqin Sharq va O‘rta yer dengizi hududlarigacha cho‘zilgan. Shu bois u nafaqat savdo, balki madaniyat va bilim almashinuviga ham xizmat qilgan."
   },
   {
     "id": "q002",
     "category": "Tarix",
-    "question": "Amir Temur davlatining poytaxti qaysi shahar bo‘lgan?",
+    "question": "Amir Temur saltanati davrida Samarqand yirik siyosiy va madaniy markazga aylangan. Uning davlatining poytaxti qaysi shahar edi?",
     "options": [
       "Buxoro",
       "Samarqand",
@@ -23,12 +23,12 @@
       "Toshkent"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: Samarqand."
+    "explanation": "💡 Samarqand Amir Temur davlatining poytaxti bo‘lgan. Temur bu shaharda ulkan qurilishlar olib borib, uni saltanatning siyosiy va madaniy markaziga aylantirgan."
   },
   {
     "id": "q003",
     "category": "Tarix",
-    "question": "Qadimgi Misr yozuvi qanday ataladi?",
+    "question": "Qadimgi misrliklar ibodatxonalar va maqbaralar devorlariga odam, hayvon hamda buyumlarni eslatuvchi belgilar bitishgan. Bu yozuv tizimi qanday ataladi?",
     "options": [
       "Mixxat",
       "Run yozuvi",
@@ -36,12 +36,12 @@
       "Lotin yozuvi"
     ],
     "answer": 2,
-    "explanation": "💡 To‘g‘ri javob: Iyeroglif."
+    "explanation": "💡 Qadimgi Misr yozuvi iyerogliflar deb ataladi. Unda rasmsimon belgilar tovushlar, so‘zlar yoki tushunchalarni ifodalash uchun ishlatilgan."
   },
   {
     "id": "q004",
     "category": "Tarix",
-    "question": "Rim imperiyasining mashhur amfiteatri qaysi?",
+    "question": "Qadimgi Rimda minglab tomoshabinlar gladiator janglari va ommaviy tomoshalarni ko‘rish uchun ulkan amfiteatrga yig‘ilishgan. Bu inshoot qaysi?",
     "options": [
       "Parfenon",
       "Kolizey",
@@ -49,12 +49,12 @@
       "Panteon"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: Kolizey."
+    "explanation": "💡 Bu — Kolizey. Rimdagi ulkan amfiteatr milodiy I asrda qurilgan va gladiator janglari kabi ommaviy tomoshalar bilan mashhur bo‘lgan."
   },
   {
     "id": "q005",
     "category": "Tarix",
-    "question": "Fransuz inqilobi qaysi yilda boshlangan?",
+    "question": "1789-yilda Fransiyada eski siyosiy tuzumga qarshi katta xalq harakati boshlandi. Fransuz inqilobi aynan qaysi yilda boshlangan?",
     "options": [
       "1776",
       "1789",
@@ -62,12 +62,12 @@
       "1848"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: 1789."
+    "explanation": "💡 Fransuz inqilobi 1789-yilda boshlandi. Bastiliya qal’asining 14-iyulda egallanishi inqilobning eng mashhur ramzlaridan biriga aylangan."
   },
   {
     "id": "q006",
     "category": "Tarix",
-    "question": "Birinchi jahon urushi qaysi yilda boshlangan?",
+    "question": "Sarayevo voqeasidan keyin Yevropadagi keskin siyosiy vaziyat keng ko‘lamli urushga aylandi. Birinchi jahon urushi qaysi yilda boshlandi?",
     "options": [
       "1912",
       "1914",
@@ -75,12 +75,12 @@
       "1918"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: 1914."
+    "explanation": "💡 Birinchi jahon urushi 1914-yilda boshlandi. Sarayevo shahrida Avstriya-Vengriya taxt vorisi Frans Ferdinandning o‘ldirilishi urush boshlanishiga turtki bo‘lgan omillardan biri edi."
   },
   {
     "id": "q007",
     "category": "Tarix",
-    "question": "Qog‘oz ilk bor qaysi mamlakatda ixtiro qilingan?",
+    "question": "Bugun kundalik hayotimizda ishlatadigan qog‘oz qadimda Sharqiy Osiyoda yaratilgan. Qog‘oz ixtirosi qaysi mamlakat bilan bog‘liq?",
     "options": [
       "Xitoy",
       "Misr",
@@ -88,12 +88,12 @@
       "Hindiston"
     ],
     "answer": 0,
-    "explanation": "💡 To‘g‘ri javob: Xitoy."
+    "explanation": "💡 Qog‘oz qadimgi Xitoyda yaratilgan. An’anaviy tarixiy manbalarda uning takomillashuvi milodiy II asrda saroy amaldori Say Lun nomi bilan bog‘lanadi."
   },
   {
     "id": "q008",
     "category": "Tarix",
-    "question": "Registon maydoni qaysi shaharda joylashgan?",
+    "question": "Uchta mashhur madrasa — Ulug‘bek, Sherdor va Tillakori — bezab turgan tarixiy maydon qaysi shaharda joylashgan?",
     "options": [
       "Buxoro",
       "Samarqand",
@@ -101,12 +101,12 @@
       "Termiz"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: Samarqand."
+    "explanation": "💡 Registon maydoni Samarqandda joylashgan. Uning ansambli Ulug‘bek, Sherdor va Tillakori madrasalaridan tashkil topgan."
   },
   {
     "id": "q009",
     "category": "Tarix",
-    "question": "Mo‘g‘ullar imperiyasining asoschisi kim?",
+    "question": "XIII asr boshlarida mo‘g‘ul qabilalarini birlashtirib, ulkan imperiyaga asos solgan hukmdor kim edi?",
     "options": [
       "Amir Temur",
       "Chingizxon",
@@ -114,12 +114,12 @@
       "Botuxon"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: Chingizxon."
+    "explanation": "💡 Mo‘g‘ullar imperiyasiga Chingizxon asos solgan. U 1206-yilda mo‘g‘ul qabilalari qurultoyida ulug‘ xon deb e’lon qilingan."
   },
   {
     "id": "q010",
     "category": "Tarix",
-    "question": "AQSh Mustaqillik deklaratsiyasi qaysi yilda qabul qilingan?",
+    "question": "AQShning mustaqillikka intilishi tarixidagi muhim hujjat — Mustaqillik deklaratsiyasi — qaysi yilda qabul qilingan?",
     "options": [
       "1492",
       "1776",
@@ -127,7 +127,7 @@
       "1865"
     ],
     "answer": 1,
-    "explanation": "💡 To‘g‘ri javob: 1776."
+    "explanation": "💡 Deklaratsiya 1776-yil 4-iyulda qabul qilingan. Shu sana AQShda Mustaqillik kuni sifatida nishonlanadi."
   },
   {
     "id": "q011",
