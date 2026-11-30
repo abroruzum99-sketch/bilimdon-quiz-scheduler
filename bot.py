@@ -45,8 +45,8 @@ def main():
             "allows_multiple_answers": "false"
         })
         used.add(q["id"])
+        STATE.write_text(json.dumps({"used": sorted(used)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f'Sent {q["id"]}: {q["question"]}')
-    STATE.write_text(json.dumps({"used": sorted(used)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()
