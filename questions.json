@@ -9,7 +9,8 @@
       "Avstraliya va Yevropa",
       "Shimoliy qutb va Hindiston"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Sharqiy Osiyo va O‘rta yer dengizi."
   },
   {
     "id": "q002",
@@ -21,7 +22,8 @@
       "Xiva",
       "Toshkent"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Samarqand."
   },
   {
     "id": "q003",
@@ -33,7 +35,8 @@
       "Iyeroglif",
       "Lotin yozuvi"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Iyeroglif."
   },
   {
     "id": "q004",
@@ -45,7 +48,8 @@
       "Akropol",
       "Panteon"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Kolizey."
   },
   {
     "id": "q005",
@@ -57,7 +61,8 @@
       "1812",
       "1848"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 1789."
   },
   {
     "id": "q006",
@@ -69,7 +74,8 @@
       "1916",
       "1918"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 1914."
   },
   {
     "id": "q007",
@@ -81,7 +87,8 @@
       "Yunoniston",
       "Hindiston"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Xitoy."
   },
   {
     "id": "q008",
@@ -93,7 +100,8 @@
       "Qo‘qon",
       "Termiz"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Samarqand."
   },
   {
     "id": "q009",
@@ -105,7 +113,8 @@
       "Xubilayxon",
       "Botuxon"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Chingizxon."
   },
   {
     "id": "q010",
@@ -117,7 +126,8 @@
       "1789",
       "1865"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 1776."
   },
   {
     "id": "q011",
@@ -129,7 +139,8 @@
       "Tinch",
       "Shimoliy Muz"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Tinch."
   },
   {
     "id": "q012",
@@ -141,7 +152,8 @@
       "Everest",
       "Elbrus"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Everest."
   },
   {
     "id": "q013",
@@ -153,7 +165,8 @@
       "6",
       "7"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 5."
   },
   {
     "id": "q014",
@@ -165,7 +178,8 @@
       "Janubiy Amerika",
       "Yevropa"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Janubiy Amerika."
   },
   {
     "id": "q015",
@@ -177,7 +191,8 @@
       "Kalahari",
       "Atakama"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Sahroi Kabir."
   },
   {
     "id": "q016",
@@ -189,7 +204,8 @@
       "Tokio",
       "Nagoya"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Tokio."
   },
   {
     "id": "q017",
@@ -201,7 +217,8 @@
       "Namibiya",
       "Zambiya"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Lesoto."
   },
   {
     "id": "q018",
@@ -213,7 +230,8 @@
       "O‘rta yer dengizi",
       "Qora dengiz"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: O‘rta yer dengizi."
   },
   {
     "id": "q019",
@@ -225,7 +243,8 @@
       "Borneo",
       "Yangi Gvineya"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Grenlandiya."
   },
   {
     "id": "q020",
@@ -237,7 +256,8 @@
       "66,5° janubiy",
       "90°"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: 0°."
   },
   {
     "id": "q021",
@@ -249,7 +269,8 @@
       "366",
       "360"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 365."
   },
   {
     "id": "q022",
@@ -261,7 +282,8 @@
       "O₂",
       "NaCl"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: H₂O."
   },
   {
     "id": "q023",
@@ -273,7 +295,8 @@
       "Yurak",
       "O‘pka"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Teri."
   },
   {
     "id": "q024",
@@ -285,7 +308,8 @@
       "7",
       "8"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 7."
   },
   {
     "id": "q025",
@@ -297,7 +321,8 @@
       "Kapalak",
       "Qo‘ng‘iz"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Asalari."
   },
   {
     "id": "q026",
@@ -309,7 +334,8 @@
       "1000",
       "10000"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 1000."
   },
   {
     "id": "q027",
@@ -321,7 +347,8 @@
       "32",
       "34"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 32."
   },
   {
     "id": "q028",
@@ -333,7 +360,8 @@
       "Lotin tili",
       "Esperanto"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Mandarin xitoy tili."
   },
   {
     "id": "q029",
@@ -345,7 +373,8 @@
       "Shimol",
       "Janub"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Shimol."
   },
   {
     "id": "q030",
@@ -357,7 +386,8 @@
       "100",
       "1000"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 100."
   },
   {
     "id": "q031",
@@ -369,7 +399,8 @@
       "Om",
       "Vatt"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Amper."
   },
   {
     "id": "q032",
@@ -381,7 +412,8 @@
       "Yupiter",
       "Yer"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Yupiter."
   },
   {
     "id": "q033",
@@ -393,7 +425,8 @@
       "Karbonat angidrid",
       "Vodorod"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Karbonat angidrid."
   },
   {
     "id": "q034",
@@ -405,7 +438,8 @@
       "Faqat elektron",
       "Foton va neytron"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Proton va neytron."
   },
   {
     "id": "q035",
@@ -417,7 +451,8 @@
       "Klaviatura",
       "Sichqoncha"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Protsessor."
   },
   {
     "id": "q036",
@@ -429,7 +464,8 @@
       "3 ming km/s",
       "300 km/s"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: 300 ming km/s."
   },
   {
     "id": "q037",
@@ -441,7 +477,8 @@
       "100",
       "150"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 100."
   },
   {
     "id": "q038",
@@ -453,7 +490,8 @@
       "Qonni haydash",
       "Ovqat hazm qilish"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Irsiy axborotni saqlash."
   },
   {
     "id": "q039",
@@ -465,7 +503,8 @@
       "Ta’sirlashmaydi",
       "Erib ketadi"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Itarishadi."
   },
   {
     "id": "q040",
@@ -477,7 +516,8 @@
       "Generator dizeli",
       "Transformator"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Fotovoltaik panel."
   },
   {
     "id": "q041",
@@ -489,7 +529,8 @@
       "32",
       "36"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 32."
   },
   {
     "id": "q042",
@@ -501,7 +542,8 @@
       "168",
       "176"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 168."
   },
   {
     "id": "q043",
@@ -513,7 +555,8 @@
       "10",
       "25"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 5."
   },
   {
     "id": "q044",
@@ -525,7 +568,8 @@
       "90°",
       "180°"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 90°."
   },
   {
     "id": "q045",
@@ -537,7 +581,8 @@
       "3",
       "5"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 2."
   },
   {
     "id": "q046",
@@ -549,7 +594,8 @@
       "13",
       "15"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 13."
   },
   {
     "id": "q047",
@@ -561,7 +607,8 @@
       "Hech bir atirgul gul emas",
       "Barcha o‘simliklar atirgul"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Atirgullar gullar turiga kiradi."
   },
   {
     "id": "q048",
@@ -573,7 +620,8 @@
       "Ikkalasi teng",
       "Hajmiga bog‘liq"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Ikkalasi teng."
   },
   {
     "id": "q049",
@@ -585,7 +633,8 @@
       "18",
       "24"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 12."
   },
   {
     "id": "q050",
@@ -597,7 +646,8 @@
       "4",
       "8"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 4."
   },
   {
     "id": "q051",
@@ -609,7 +659,8 @@
       "11",
       "12"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 11."
   },
   {
     "id": "q052",
@@ -621,7 +672,8 @@
       "6",
       "7"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 5."
   },
   {
     "id": "q053",
@@ -633,7 +685,8 @@
       "Break",
       "Tie"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Deuce."
   },
   {
     "id": "q054",
@@ -645,7 +698,8 @@
       "50",
       "100"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 42,195."
   },
   {
     "id": "q055",
@@ -657,7 +711,8 @@
       "7",
       "11"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: 5."
   },
   {
     "id": "q056",
@@ -669,7 +724,8 @@
       "16",
       "18"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 16."
   },
   {
     "id": "q057",
@@ -681,7 +737,8 @@
       "4",
       "5"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 4."
   },
   {
     "id": "q058",
@@ -693,7 +750,8 @@
       "Faqat oyoq bilan",
       "Orqasi bilan doim"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Qo‘l va oyoqlarni simmetrik harakatlantirib."
   },
   {
     "id": "q059",
@@ -705,7 +763,8 @@
       "7",
       "8"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 6."
   },
   {
     "id": "q060",
@@ -717,7 +776,8 @@
       "Yugurish",
       "Chang‘i"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Velosport."
   },
   {
     "id": "q061",
@@ -729,7 +789,8 @@
       "Ogahiy",
       "Muqimiy"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Alisher Navoiy."
   },
   {
     "id": "q062",
@@ -741,7 +802,8 @@
       "Oybek",
       "G‘afur G‘ulom"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Abdulla Qodiriy."
   },
   {
     "id": "q063",
@@ -753,7 +815,8 @@
       "Mark Tven",
       "Jek London"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Antuan de Sent-Ekzyuperi."
   },
   {
     "id": "q064",
@@ -765,7 +828,8 @@
       "Alisher Navoiy",
       "Mirzo Ulug‘bek"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Zahiriddin Muhammad Bobur."
   },
   {
     "id": "q065",
@@ -777,7 +841,8 @@
       "Viktor Gyugo",
       "Gyote"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Uilyam Shekspir."
   },
   {
     "id": "q066",
@@ -789,7 +854,8 @@
       "Pirimqul Qodirov",
       "O‘tkir Hoshimov"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Xudoyberdi To‘xtaboyev."
   },
   {
     "id": "q067",
@@ -801,7 +867,8 @@
       "Masal",
       "Hikoya"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Doston."
   },
   {
     "id": "q068",
@@ -813,7 +880,8 @@
       "Abdulla Qahhor",
       "Hamza"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Cho‘lpon."
   },
   {
     "id": "q069",
@@ -825,7 +893,8 @@
       "Lev Tolstoy",
       "Frans Kafka"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Migel de Servantes."
   },
   {
     "id": "q070",
@@ -837,7 +906,8 @@
       "Ahmad Yassaviy",
       "Beruniy"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Yusuf Xos Hojib."
   },
   {
     "id": "q071",
@@ -849,7 +919,8 @@
       "Misr",
       "Fors"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Qadimgi Yunoniston."
   },
   {
     "id": "q072",
@@ -861,7 +932,8 @@
       "1492",
       "1648"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 1215."
   },
   {
     "id": "q073",
@@ -873,7 +945,8 @@
       "1989",
       "1991"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 1989."
   },
   {
     "id": "q074",
@@ -885,7 +958,8 @@
       "Aztek",
       "Olmek"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Inka."
   },
   {
     "id": "q075",
@@ -897,7 +971,8 @@
       "Turkiya",
       "Misr"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Gretsiya."
   },
   {
     "id": "q076",
@@ -909,7 +984,8 @@
       "Tibbiyot",
       "Dengizchilik"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Astronomiya."
   },
   {
     "id": "q077",
@@ -921,7 +997,8 @@
       "1945",
       "1947"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 1945."
   },
   {
     "id": "q078",
@@ -933,7 +1010,8 @@
       "Suv ombori sifatida",
       "Ibodatxona sifatida"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Mudofaa uchun."
   },
   {
     "id": "q079",
@@ -945,7 +1023,8 @@
       "Hind va Gang",
       "Amudaryo va Sirdaryo"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Dajla va Furot."
   },
   {
     "id": "q080",
@@ -957,7 +1036,8 @@
       "XV–XVI asrlar",
       "XVIII–XIX asrlar"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: IX–X asrlar."
   },
   {
     "id": "q081",
@@ -969,7 +1049,8 @@
       "Drakensberg",
       "Kenya tog‘i"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Kilimanjaro."
   },
   {
     "id": "q082",
@@ -981,7 +1062,8 @@
       "Ottava",
       "Monreal"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Ottava."
   },
   {
     "id": "q083",
@@ -993,7 +1075,8 @@
       "Qora dengiz",
       "Shimoliy dengiz"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: O‘lik dengiz."
   },
   {
     "id": "q084",
@@ -1005,7 +1088,8 @@
       "Afrika",
       "Osiyo"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Janubiy Amerika."
   },
   {
     "id": "q085",
@@ -1017,7 +1101,8 @@
       "Istanbul",
       "Antaliya"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Istanbul."
   },
   {
     "id": "q086",
@@ -1029,7 +1114,8 @@
       "Yaponiya",
       "Meksika"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Turkiya."
   },
   {
     "id": "q087",
@@ -1041,7 +1127,8 @@
       "Boltiq va Shimoliy dengizlar",
       "Arabiston va Hind okeani"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: O‘rta yer va Qizil dengizlar."
   },
   {
     "id": "q088",
@@ -1053,7 +1140,8 @@
       "Viktoriya",
       "Superior"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Baykal."
   },
   {
     "id": "q089",
@@ -1065,7 +1153,8 @@
       "Chirchiq",
       "Qashqadaryo"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Sirdaryo."
   },
   {
     "id": "q090",
@@ -1077,7 +1166,8 @@
       "Tinch okeani",
       "Shimoliy Muz okeani"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Atlantika okeani."
   },
   {
     "id": "q091",
@@ -1089,7 +1179,8 @@
       "4",
       "5"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 4."
   },
   {
     "id": "q092",
@@ -1101,7 +1192,8 @@
       "Mis",
       "Alyuminiy"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Simob."
   },
   {
     "id": "q093",
@@ -1113,7 +1205,8 @@
       "24",
       "36"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 24."
   },
   {
     "id": "q094",
@@ -1125,7 +1218,8 @@
       "Ot",
       "Jayron"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Gepard."
   },
   {
     "id": "q095",
@@ -1137,7 +1231,8 @@
       "Metan",
       "Vodorod"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Kislorod."
   },
   {
     "id": "q096",
@@ -1149,7 +1244,8 @@
       "Tuyaqush",
       "Pingvin"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Kolibri."
   },
   {
     "id": "q097",
@@ -1161,7 +1257,8 @@
       "50",
       "100"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 10."
   },
   {
     "id": "q098",
@@ -1173,7 +1270,8 @@
       "Jirafa",
       "Begemot"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Ko‘k kit."
   },
   {
     "id": "q099",
@@ -1185,7 +1283,8 @@
       "306",
       "406"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 206."
   },
   {
     "id": "q100",
@@ -1197,7 +1296,8 @@
       "Qish",
       "Kuzdan keyin"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Yoz."
   },
   {
     "id": "q101",
@@ -1209,7 +1309,8 @@
       "Kislotali",
       "Metall"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: Kislotali."
   },
   {
     "id": "q102",
@@ -1221,7 +1322,8 @@
       "Quyosh",
       "Venera"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Oy."
   },
   {
     "id": "q103",
@@ -1233,7 +1335,8 @@
       "Faqat yuqori tovushlar",
       "Faqat past tovushlar"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Yo‘q."
   },
   {
     "id": "q104",
@@ -1245,7 +1348,8 @@
       "Paskal",
       "Vatt"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Nyuton."
   },
   {
     "id": "q105",
@@ -1257,7 +1361,8 @@
       "Mars",
       "Yer"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Merkuriy."
   },
   {
     "id": "q106",
@@ -1269,7 +1374,8 @@
       "Volt",
       "Kulon"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Om."
   },
   {
     "id": "q107",
@@ -1281,7 +1387,8 @@
       "Magnit maydon",
       "Tovush chastotasi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: To‘lqin uzunligi."
   },
   {
     "id": "q108",
@@ -1293,7 +1400,8 @@
       "Namlik",
       "Tezlik"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Harorat."
   },
   {
     "id": "q109",
@@ -1305,7 +1413,8 @@
       "Om qonuni",
       "Paskal qonuni"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Butun olam tortishish qonuni."
   },
   {
     "id": "q110",
@@ -1317,7 +1426,8 @@
       "Yadro",
       "Ribosoma"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Xloroplast."
   },
   {
     "id": "q111",
@@ -1329,7 +1439,8 @@
       "15",
       "18"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 15."
   },
   {
     "id": "q112",
@@ -1341,7 +1452,8 @@
       "Shanba",
       "Yakshanba"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Juma."
   },
   {
     "id": "q113",
@@ -1353,7 +1465,8 @@
       "5 000",
       "8 000"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 5 000."
   },
   {
     "id": "q114",
@@ -1365,7 +1478,8 @@
       "10",
       "16"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 10."
   },
   {
     "id": "q115",
@@ -1377,7 +1491,8 @@
       "Bir kishi sanalmaydi",
       "Bu mumkin emas"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Bobo, ota va o‘g‘il."
   },
   {
     "id": "q116",
@@ -1389,7 +1504,8 @@
       "180°",
       "270°"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 180°."
   },
   {
     "id": "q117",
@@ -1401,7 +1517,8 @@
       "14",
       "16"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 12."
   },
   {
     "id": "q118",
@@ -1413,7 +1530,8 @@
       "55",
       "50"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 60."
   },
   {
     "id": "q119",
@@ -1425,7 +1543,8 @@
       "1",
       "0"
     ],
-    "answer": 3
+    "answer": 3,
+    "explanation": "💡 To‘g‘ri javob: 0."
   },
   {
     "id": "q120",
@@ -1437,7 +1556,8 @@
       "7",
       "8"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 6."
   },
   {
     "id": "q121",
@@ -1449,7 +1569,8 @@
       "15",
       "21"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: 11."
   },
   {
     "id": "q122",
@@ -1461,7 +1582,8 @@
       "Uchburchak",
       "Olti burchak"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Kvadrat."
   },
   {
     "id": "q123",
@@ -1473,7 +1595,8 @@
       "Raqib jarima maydonida",
       "Faqat markazda"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: O‘z jarima maydonida."
   },
   {
     "id": "q124",
@@ -1485,7 +1608,8 @@
       "7",
       "8"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 7."
   },
   {
     "id": "q125",
@@ -1497,7 +1621,8 @@
       "Kurash",
       "Boks"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Golf."
   },
   {
     "id": "q126",
@@ -1509,7 +1634,8 @@
       "Qayiq",
       "Velosiped"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Poyga avtomobili."
   },
   {
     "id": "q127",
@@ -1521,7 +1647,8 @@
       "Beysbol",
       "Suv polosi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Biatlon."
   },
   {
     "id": "q128",
@@ -1533,7 +1660,8 @@
       "Kub",
       "Silindr"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Oval."
   },
   {
     "id": "q129",
@@ -1545,7 +1673,8 @@
       "To‘p kiritib",
       "Nishonga otib"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Uloqtirish yoki ushlab turish orqali."
   },
   {
     "id": "q130",
@@ -1557,7 +1686,8 @@
       "9",
       "11"
     ],
-    "answer": 2
+    "answer": 2,
+    "explanation": "💡 To‘g‘ri javob: 9."
   },
   {
     "id": "q131",
@@ -1569,7 +1699,8 @@
       "Cho‘lpon",
       "Said Ahmad"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Abdulla Qodiriy."
   },
   {
     "id": "q132",
@@ -1581,7 +1712,8 @@
       "Hamid Olimjon",
       "Erkin Vohidov"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: G‘afur G‘ulom."
   },
   {
     "id": "q133",
@@ -1593,7 +1725,8 @@
       "Sofokl",
       "Aristofan"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Gomer."
   },
   {
     "id": "q134",
@@ -1605,7 +1738,8 @@
       "Anton Chexov",
       "Ivan Turgenev"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Lev Tolstoy."
   },
   {
     "id": "q135",
@@ -1617,7 +1751,8 @@
       "Xiva",
       "Andijon"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Toshkent."
   },
   {
     "id": "q136",
@@ -1629,7 +1764,8 @@
       "Ahmad Yugnakiy",
       "Alisher Navoiy"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Mahmud Koshg‘ariy."
   },
   {
     "id": "q137",
@@ -1641,7 +1777,8 @@
       "Kafka",
       "Brext"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Gyote."
   },
   {
     "id": "q138",
@@ -1653,7 +1790,8 @@
       "Mark Tven",
       "Jorj Oruell"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "💡 To‘g‘ri javob: Ernest Heminguey."
   },
   {
     "id": "q139",
@@ -1665,7 +1803,8 @@
       "Pirimqul Qodirov",
       "Odil Yoqubov"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Oybek."
   },
   {
     "id": "q140",
@@ -1677,6 +1816,7 @@
       "Charlz Dikkens",
       "Lyuis Kerroll"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "💡 To‘g‘ri javob: Jonatan Svift."
   }
 ]
