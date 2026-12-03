@@ -1,43 +1,78 @@
-# Bilimdon Quiz UZ — Telegram avtomatik viktorinalari
+# Bilimdon Quiz UZ
 
-Kuniga ikki marta kanalga 15 tadan Telegram Quiz Poll yuboradi:
-- 12:00 va 20:00, Toshkent vaqti (UTC+5)
-- Har savolda 4 ta javob varianti
-- Telegram javob berilgach to‘g‘ri javobni ko‘rsatadi
-- Yuborilgan savollar tarixi saqlanadi; takror savollar yuborilmaydi
-- Savollar zaxirasi kamayganda Gemini AI yangi o‘zbekcha savollar yaratadi va bazaga avtomatik qo‘shadi
+Telegram kanal va shaxsiy bot orqali o‘zbek tilidagi 15 savolli viktorina loyihasi.
 
-## Majburiy sozlash
+**Shior:** “Bilimingizni sinang, zakovatingizni namoyon eting!”
 
-1. Telegram bot @Bilimdon_Quiz_UZ kanalida administrator bo‘lib, xabar yuborish huquqiga ega bo‘lsin.
-2. Repository → Settings → Secrets and variables → Actions → New repository secret.
-3. BOT_TOKEN nomli secret yarating va BotFather tokenini qiymatiga kiriting. Tokenni chatga yoki kodga yozmang.
-4. CHANNEL_ID nomli secret yarating; qiymati @Bilimdon_Quiz_UZ.
-5. Google AI Studio orqali bepul Gemini API kalitini oling: https://aistudio.google.com/app/apikey
-6. GEMINI_API_KEY nomli yangi GitHub Actions secret yarating va Gemini kalitini shu yerga kiriting. Kalitni chatga yoki kodga yozmang.
-7. Actions sahifasida workflow ishga tushishiga ruxsat bering.
+- Kanal: https://t.me/Bilimdon_Quiz_UZ
+- Bot: https://t.me/AqilvoyBilimdonQuizUzBot
 
-## Ishlash tartibi
+## Ishlash arxitekturasi
 
-Dastlab questions.json dagi mavjud savollardan foydalanadi. Ishlatilmagan savollar 45 tadan kamayganda Gemini AI yangi savollar yaratib bazaga qo‘shadi. Yangi savollar va yuborilgan savollar tarixi GitHub repository’ga avtomatik saqlanadi. Savollar 7 ta mavzu bo‘yicha aralashtiriladi.
+Production ish muhiti Supabase Edge Function + PostgreSQL + Supabase Cron asosida ishlaydi.
 
-## Sinash
+- Edge Function: `bilimdon-quiz`
+- Database schema: `bilimdon`
+- Storage bucket: `bilimdon-images` (public, PNG/JPG/WEBP, 5 MB gacha)
+- Telegram bot webhook: `/functions/v1/bilimdon-quiz`
+- Kanal viktorinalari anonim Telegram Quiz Poll ko‘rinishida.
+- Shaxsiy viktorinalar bot chatida o‘tkaziladi va rasmiy reytingga qo‘shiladi.
+- Kanalda qatnashish uchun botni boshlash shart emas; shaxsiy TOP-10 uchun botda viktorinani yakunlash kerak.
 
-Actions → Daily Telegram quizzes → Run workflow. Har ishga tushirishda 15 ta savol yuboriladi.
+## Kontent va jadval
 
-GitHub Actions jadvali band vaqtda bir necha daqiqaga kechikishi mumkin. Gemini API bepul tarifida model va so‘rovlar uchun limitlar mavjud; limitga yetilsa savol yaratish keyingi ishga tushirishgacha muvaffaqiyatsiz bo‘lishi mumkin.
+Savollar bazasida 7 yo‘nalish bo‘yicha 140 ta faol savol bor (har birida 20 tadan):
 
-## Shaxsiy viktorina va reyting
+- Tarix
+- Geografiya
+- Umumiy bilimlar
+- Fan va texnika
+- Mantiqiy savollar
+- Sport
+- Adabiyot
 
-`scoring_bot.py` shaxsiy chatda ishlaydi. Railway worker doimiy ishlashi va SQLite bazasini saqlash uchun `/data` ga ulangan persistent volume kerak.
+Rejalashtirilgan kanal postlari (Toshkent vaqti, UTC+5):
 
-Railway servisida quyidagi environment variable'larni o'rnating:
-- `BOT_TOKEN` — BotFather tokeni (GitHub Actions'dagi BOT_TOKEN bilan bir xil).
-- `CHANNEL_ID` — `@Bilimdon_Quiz_UZ`.
-- `DATABASE_PATH` — `/data/bilimdon_scores.sqlite3`.
+| Vaqt | Kontent |
+|---|---|
+| 09:00 | Kun savoli |
+| 12:00 | 15 savolli kanal viktorinasi |
+| 18:00 | Kechki viktorina eslatmasi |
+| 20:00 | 15 savolli kanal viktorinasi |
+| 23:55 | Kunlik TOP-10 |
+| Yakshanba 23:55 | Haftalik TOP-10 |
 
-Start command: `python scoring_bot.py`.
+Har bir shaxsiy viktorinada 15 savol, har bir to‘g‘ri javob 1 ball. Kanal viktorinalari anonim bo‘lgani uchun shaxsiy reytingga kiritilmaydi.
 
-Foydalanuvchi botda `/start` qiladi, keyin `/quiz` bilan 15 savolli shaxsiy viktorinani boshlaydi. Har bir to‘g‘ri javob 1 ball. `/daily` va `/weekly` natijalarni ko‘rsatadi; worker har kuni 23:55 da kunlik TOP-10 ni, yakshanba kuni esa haftalik TOP-10 ni kanalga chiqaradi.
+## Rasmlar
 
-Rasmli savol qo‘shish uchun savol obyektiga `image_url` maydonini kiriting. Bot Telegram quizining tavsif qismida rasmni ko‘rsatadi. Hozirgi 140 savolli bankda rasm manzillari hali yo‘q — rasmli savollar bankka alohida qo‘shilishi kerak.
+Savol yozuvida `image_url` maydoni ishlatiladi. Viktorina tanlash kodi bir 15 savolli to‘plamga ko‘pi bilan 2 ta rasmli savol tanlaydi; qolgan savollar matnli bo‘ladi. Rasm ichida matn, harf, raqam, logo yoki watermark bo‘lmasligi kerak.
+
+Storage bucket tayyor, ammo savollarga rasm fayllari hali yuklanib biriktirilmagan.
+
+## Ma’lumotlar xavfsizligi
+
+- `bilimdon` sxemasidagi jadvallarda RLS yoqilgan.
+- Bot ma’lumotlar bazasiga faqat server tomondagi service role orqali murojaat qiladi.
+- Telegram bot tokeni va webhook maxfiy kaliti Supabase Functions Secrets ichida saqlanadi.
+- Hech qanday token yoki service-role kalitini GitHub, kod yoki chatga joylamang.
+
+## Reyting va hisoblash
+
+Shaxsiy viktorina javoblari `bilimdon.answers` jadvalida saqlanadi. Natijalar PostgreSQL ichidagi `bilimdon.recalculate_session_score(uuid)` funksiyasi orqali sessiya darajasida qayta hisoblanadi. Bu parallel javoblar kelganda ball yo‘qolib qolishining oldini oladi.
+
+Kunlik va haftalik TOP-10 tugallangan shaxsiy viktorinalar natijalaridan hisoblanadi.
+
+## Ishga tushirish va tekshirish
+
+1. Supabase Dashboard: https://supabase.com/dashboard/project/wbciaycoopdpdcutrviw
+2. Edge Functions bo‘limida `bilimdon-quiz` funksiyasi holatini tekshiring.
+3. Database → Cron bo‘limida yuqoridagi vazifalar faol ekanini tekshiring.
+4. Function Secrets ichida `TELEGRAM_BOT_TOKEN` va `TELEGRAM_WEBHOOK_SECRET` mavjud bo‘lishi kerak.
+5. Botda `/start` va `/quiz` buyruqlarini sinang.
+
+Cron so‘rovlari 30 soniyagacha kutish bilan yuboriladi. Cron jadvalidagi “succeeded” holati faqat SQL vazifasi ishga tushganini bildiradi; haqiqiy HTTP natijasini `net._http_response` jadvalidagi status_code orqali tekshiring.
+
+## Eslatma
+
+Production kod Supabase Edge Function ichida joylashgan. Ushbu README arxitektura va amaldagi sozlamalarni hujjatlashtiradi; maxfiy kalitlar repozitoriyga kiritilmaydi.
