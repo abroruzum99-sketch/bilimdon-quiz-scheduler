@@ -1,9 +1,8 @@
 name: Daily Telegram quizzes
 
+# Legacy publisher retained for emergency manual use only.
+# Production schedule is managed exclusively by Supabase Cron.
 on:
-  schedule:
-    - cron: "0 7 * * *"   # 12:00 Tashkent (UTC+5)
-    - cron: "0 15 * * *"  # 20:00 Tashkent (UTC+5)
   workflow_dispatch:
 
 permissions:
